@@ -1,6 +1,6 @@
 # Mateus Moura 👨‍💻
 
-Engenheiro de QA com forte atuação em automação de testes de larga escala e qualidade contínua, trabalhando em sistemas enterprise na Claro Brasil (Global Hitss). Atuo no desenvolvimento de arquiteturas de testes Web, Mobile, Desktop e API, além de estruturar pipelines de CI/CD e ambientes conteinerizados. 
+Analista de QA com forte atuação em automação de testes de larga escala e qualidade contínua, trabalhando em sistemas enterprise na Claro Brasil (Global Hitss). Atuo no desenvolvimento de arquiteturas de testes Web, Mobile, Desktop e API, além de estruturar pipelines de CI/CD e ambientes conteinerizados. 
 
 Possuo um background sólido em desenvolvimento backend (Node.js/TypeScript), o que me dá uma mentalidade de engenharia próxima ao código, arquitetura de sistemas e facilidade para resolver problemas complexos na esteira de entrega.
 
